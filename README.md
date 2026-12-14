@@ -23,3 +23,8 @@ An independent ButterFly community fork of PhotoCraft with local AI editing thro
 - [PhotoCraft MIT license](LICENSE-MIT) and [Apache-2.0 license](LICENSE-APACHE)
 
 The [Windows installer, bundled ComfyUI source and checksums](https://huggingface.co/buckets/bjjmusic/photocraft-r10) are hosted on Hugging Face. Model weights are downloaded separately. Qwen Image 2.1 Turbo is subject to the Qwen Research License.
+
+
+## 설치 및 사용 영상 / Installation & Demo
+
+[PhotoCraft R10 설치 및 사용 영상 (YouTube)](https://youtu.be/D6oyXgKut5c)
