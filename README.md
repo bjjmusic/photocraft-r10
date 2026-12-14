@@ -1,8 +1,20 @@
-<p align="center"><img src="PhotoCraft-R10-Logo.png" alt="PhotoCraft R10 ButterFly logo" width="260"></p>
+[![Watch the PhotoCraft R10 installation and demo video](https://github.com/user-attachments/assets/29aa50f5-f26b-4243-becc-c1600c573eae)](https://youtu.be/D6oyXgKut5c)
 
 # PhotoCraft R10 · ButterFly Edition
 
-**[R10 다운로드 및 설치 안내](https://github.com/bjjmusic/photocraft-r10/releases/tag/R10)** · **[최신 릴리스 / Latest release](https://github.com/bjjmusic/photocraft-r10/releases/latest)**
+[**R10 설치 및 사용 영상 / Watch on YouTube**](https://youtu.be/D6oyXgKut5c)
+
+## Downloads / 다운로드
+
+### R10 · Windows x64
+
+[**Download R10 Installer ZIP (3.33 GB) · Hugging Face**](https://huggingface.co/buckets/bjjmusic/photocraft-r10/resolve/PhotoCraft-R10-Windows-x64.zip?download=true)
+
+**Just download, extract, and install.** Download the installer ZIP above, extract it, and run the setup EXE inside.
+
+설치는 위 ZIP 하나면 됩니다. 압축을 푼 뒤 안에 있는 설치 EXE를 실행하세요.
+
+[R10 릴리스 및 체크섬 / Release notes & checksum](https://github.com/bjjmusic/photocraft-r10/releases/tag/R10) · [모든 릴리스 / All releases](https://github.com/bjjmusic/photocraft-r10/releases)
 
 [PhotoCraft](https://github.com/storytold/photocraft)에 ComfyUI 기반 로컬 AI 편집을 더한 ButterFly 커뮤니티 포크입니다. 원본은 ArtCraft Team과 PhotoCraft 기여자들이 만들었습니다.
 
@@ -12,6 +24,8 @@ An independent ButterFly community fork of PhotoCraft with local AI editing thro
 - **Generative Expand** fills the new canvas area after cropping.
 - **Remove Background and Select Subject** create masks and selections.
 - **Qwen Image 2.1 references** accept one reference image using `@image1`. AI Fill can recall five prompts and four reference paths.
+
+<p><img src="PhotoCraft-R10-Logo.png" alt="PhotoCraft R10 ButterFly logo" width="160"></p>
 
 ## Build and distribution
 
@@ -23,8 +37,3 @@ An independent ButterFly community fork of PhotoCraft with local AI editing thro
 - [PhotoCraft MIT license](LICENSE-MIT) and [Apache-2.0 license](LICENSE-APACHE)
 
 The [Windows installer, bundled ComfyUI source and checksums](https://huggingface.co/buckets/bjjmusic/photocraft-r10) are hosted on Hugging Face. Model weights are downloaded separately. Qwen Image 2.1 Turbo is subject to the Qwen Research License.
-
-
-## 설치 및 사용 영상 / Installation & Demo
-
-[PhotoCraft R10 설치 및 사용 영상 (YouTube)](https://youtu.be/D6oyXgKut5c)
