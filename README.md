@@ -1,3 +1,10 @@
+## PhotoCraft R11 · 최신 버전 / Latest release
+
+- [R11 Windows x64 설치 ZIP (2.43 GB)](https://huggingface.co/buckets/bjjmusic/photocraft-r10/resolve/PhotoCraft-R11-Windows-x64.zip?download=true)
+- [R11 변경 사항 · 소스 · SHA-256](https://github.com/bjjmusic/photocraft-r10/releases/tag/R11)
+
+Ideogram 4.6 dev 추가, Qwen 2.1 Turbo 기본 적용, 기존 ComfyUI 모델 재사용을 지원합니다. ZIP을 푼 뒤 안에 있는 설치 EXE를 실행하세요.
+
 [![Watch the PhotoCraft R10 installation and demo video](https://github.com/user-attachments/assets/29aa50f5-f26b-4243-becc-c1600c573eae)](https://youtu.be/D6oyXgKut5c)
 
 # PhotoCraft R10 · ButterFly Edition
